@@ -1,0 +1,54 @@
+# ============================================================================
+# DÉPENDANCES BACKEND FASTAPI - APPLICATION FNE
+# Python 3.11+
+# ============================================================================
+
+# Framework web
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# Base de données
+sqlalchemy==2.0.25
+psycopg2-binary==2.9.9
+alembic==1.13.1
+
+# Validation et sérialisation
+pydantic==2.5.3
+pydantic-settings==2.1.0
+email-validator==2.1.0
+
+# Authentification et sécurité
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.1.2
+cryptography==42.0.0
+
+# HTTP Client pour API FNE
+httpx==0.26.0
+
+# Excel
+openpyxl==3.1.2
+pandas==2.1.4
+
+# PDF et QR Code
+reportlab==4.0.9
+qrcode[pil]==7.4.2
+Pillow==10.2.0
+
+# Utilitaires
+python-dotenv==1.0.0
+python-dateutil==2.8.2
+
+# CORS
+fastapi-cors==0.0.6
+
+# Logs
+loguru==0.7.2
+
+# Tests (optionnel)
+pytest==7.4.4
+pytest-asyncio==0.23.3
+httpx==0.26.0
+
+gunicorn==21.2.0
